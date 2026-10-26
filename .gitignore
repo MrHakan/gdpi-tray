@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+out/
+.vs/
+*.user
+
+# Written next to the exe at runtime
+settings.ini
+log.txt
