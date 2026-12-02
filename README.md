@@ -1,5 +1,8 @@
 # GoodbyeDPI Tray
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/gdpi-tray/total?style=for-the-badge&logo=github&label=downloads&color=0078d4)](https://github.com/MrHakan/gdpi-tray/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/gdpi-tray?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/gdpi-tray/releases/latest)
+
 [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI)'ı yalnızca seçtiğin uygulamalara uygulayan, sistem tepsisinde çalışan küçük bir Windows aracı.
 Örneğin sadece Discord'u açar; tarayıcın ve diğer programlar olduğu gibi bağlanmaya devam eder.
 
